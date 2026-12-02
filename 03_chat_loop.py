@@ -25,7 +25,7 @@ while True:
             stream=True,
         )
         print("GLM:",end=" ")
-        full_reply= " "
+        full_reply= ""
         for reply in stream:
             chiok = reply.choices[0].delta.content
             if chiok != None:
